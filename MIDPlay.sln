@@ -1,0 +1,42 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 12.0.21005.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MIDPlay", "MIDPlay\MIDPlay.csproj", "{B0334F94-2861-4A87-BFDD-E76A13822EBB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MIDPlay.BackgroundAudio", "MIDPlay.BackgroundAudio\MIDPlay.BackgroundAudio.csproj", "{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM = Debug|ARM
+		Debug|x86 = Debug|x86
+		Release|ARM = Release|ARM
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Debug|ARM.ActiveCfg = Debug|ARM
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Debug|ARM.Build.0 = Debug|ARM
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Debug|ARM.Deploy.0 = Debug|ARM
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Debug|x86.ActiveCfg = Debug|x86
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Debug|x86.Build.0 = Debug|x86
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Debug|x86.Deploy.0 = Debug|x86
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Release|ARM.ActiveCfg = Release|ARM
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Release|ARM.Build.0 = Release|ARM
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Release|ARM.Deploy.0 = Release|ARM
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Release|x86.ActiveCfg = Release|x86
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Release|x86.Build.0 = Release|x86
+		{B0334F94-2861-4A87-BFDD-E76A13822EBB}.Release|x86.Deploy.0 = Release|x86
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Debug|ARM.ActiveCfg = Debug|ARM
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Debug|ARM.Build.0 = Debug|ARM
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Debug|x86.ActiveCfg = Debug|x86
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Debug|x86.Build.0 = Debug|x86
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Release|ARM.ActiveCfg = Release|ARM
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Release|ARM.Build.0 = Release|ARM
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Release|x86.ActiveCfg = Release|x86
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

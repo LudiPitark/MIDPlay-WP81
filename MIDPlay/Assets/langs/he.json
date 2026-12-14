@@ -1,0 +1,216 @@
+{
+  "action": {
+    "back": "חזור",
+    "cancel": "ביטול",
+    "exit": "יציאה",
+    "ok": "אישור",
+    "save": "שמור"
+  },
+  "app": {
+    "name": "MIDPlay"
+  },
+  "confirm": {
+    "exit": "אתה בטוח שאתה רוצה לצאת?",
+    "discard_changes": "לבטל שינויים שלא נשמרו?"
+  },
+  "favorites": {
+    "add": "הוסף למועדפים",
+    "error": {
+      "remove_failed": "המחיקה מהמועדפים נכשלה",
+      "save_failed": "שמירת המועדפים נכשלה"
+    },
+    "remove": "מחק מהמועדפים",
+    "status": {
+      "added": "נוסף למועדפים",
+      "already_exists": "כבר נמצא במועדפים",
+      "removed": "נמחק מהמועדפים"
+    }
+  },
+  "language": {
+    "en": "English",
+    "tr": "Türkçe",
+    "vi": "Tiếng Việt",
+    "he": "עברית",
+    "pl": "Polski"
+  },
+  "media": {
+    "album": "אלבום",
+    "playlist": "רשימת השמעה",
+    "track": "רצועה"
+  },
+  "menu": {
+    "discover_playlists": "גלה רשימות השמעה",
+    "favorites": "מועדפים",
+    "now_playing": "מושמע כעת",
+    "recent": "אחרונים",
+    "reorder": "סדר תפריט",
+    "search": "חיפוש",
+    "settings": "הגדרות",
+    "about": "אודות",
+    "visibility": "נראות התפריט",
+    "equalizer": "אקולייזר"
+  },
+  "player": {
+    "next": "הבא",
+    "play": "נגן",
+    "previous": "הקודם",
+    "repeat": "חזרה",
+    "show_playlist": "הצג רשימת השמעה",
+    "shuffle": "ערבוב",
+    "status": {
+      "loading": "טוען...",
+      "paused": "בהשהייה",
+      "playing": "מושמע כעת...",
+      "starting": "מתחיל...",
+      "stopped": "מופסק",
+      "stopping": "עוצר...",
+      "finished": "סיים",
+      "ready": "מוכן"
+    },
+    "stop": "עצור",
+    "volume": "עוצמת שמע"
+  },
+  "details": {
+    "title": "פרטים",
+    "name": "שם",
+    "type": "סוג",
+    "custom": "מותאם אישית",
+    "system": "מערכת",
+    "track_count": "מספר רצועות",
+    "artist": "אמן",
+    "duration": "משך זמן",
+    "url": "כתובת URL",
+    "unknown_artist": "אמן לא ידוע",
+    "unknown_duration": "משך זמן לא ידוע",
+    "no_url": "אין כתובת URL"
+  },
+  "playlist": {
+    "add_track": "הוסף לרשימת השמעה",
+    "create": "צור רשימת השמעה",
+    "confirm": {
+      "delete_with_tracks": "רשימת ההשמעה הזו מכילה שירים. למחוק את רשימת ההשמעה ואת כל השירים?"
+    },
+    "view_tracks": "הצג רשימת רצועות",
+    "error": {
+      "add_track_failed": "הוספת הרצועה לרשימת ההשמעה נכשלה",
+      "track_already_exists": "הרצועה כבר נמצאת ברשימת ההשמעה",
+      "cannot_rename_system": "לא ניתן לשנות את השם של רשימת השמעה של המערכת",
+      "create_failed": "נכשל ביצירת רשימת השמעה",
+      "empty_name": "שם רשימת ההשמעה לא יכול להיות ריק",
+      "remove_track_failed": "מחיקת הרצועה מרשימת ההשמעה נכשל",
+      "rename_failed": "שינוי השם של רשימת ההשמעה נכשל"
+    },
+    "name": "שם רשימת השמעה",
+    "rename": "שנה שם רשימת השמעה",
+    "select": "בחר רשימת השמעה",
+    "status": {
+      "created": "רשימת השמעה נוצרה בהצלחה",
+      "no_custom": "אין רשימות השמעה מותאמות אישית זמינות",
+      "renamed": "שמה של רשימת ההשמעה שונה בהצלחה",
+      "track_added": "הרצועה נוספה לרשימת ההשמעה בהצלחה",
+      "track_removed": "הרצועה נמחקה מרשימת ההשמעה בהצלחה"
+    }
+  },
+  "queue": {
+    "add_to_queue": "הוסף לתור",
+    "add_all_to_queue": "הוסף הכל לתור",
+    "added": "נוסף לתור",
+    "sort": "מיין תור",
+    "save_as_playlist": "שמור כרשימת השמעה"
+  },
+  "recent": {
+    "clear": "נקה היסטוריה",
+    "confirm": {
+      "clear": "לנקות את כל הפריטים האחרונים?"
+    },
+    "status": {
+      "cleared": "ההיסטוריה נוקתה"
+    }
+  },
+  "search": {
+    "error": {
+      "empty_keyword": "אנא הכנס מונח לחיפוש"
+    },
+    "placeholder": "הכנס מונח לחיפוש...",
+    "results": "תוצאות חיפוש",
+    "status": {
+      "no_results": "לא נמצאו תוצאות",
+      "searching": "מחפש: {0}"
+    },
+    "type": "סוג חיפוש"
+  },
+  "session": {
+    "resume_prompt": "להמשיך את ההפעלה האחרונה?"
+  },
+  "settings": {
+    "audio_quality": "איכות שמע",
+    "auto_update": "עדכון אוטומטי",
+    "check_update": "בדוק עדכונים זמינים",
+    "save_last_session": "שמור הפעלה אחרונה",
+    "options": "אפשרויות",
+    "theme_mode": "ערכת נושא",
+    "theme_color": "צבע ערכת הנושא",
+    "load_thumbnails": "טען תמונות ממוזערות",
+    "theme_mode_options": {
+      "light": "בהיר",
+      "dark": "כהה"
+    },
+    "player_method": "שיטת נגינה",
+    "player_method_options": {
+      "pass_inputstream": "העבר InputStream",
+      "pass_url": "העבר URL"
+    },
+    "error": {
+      "save_failed": "שמירת ההגדרות נכשלה",
+      "save_theme": "שגיאה בשמירת ערכת הנושא: {0}",
+      "load_theme": "שגיאה בטעינת ערכת הנושא: {0}",
+      "color_update_failed": "עדכון צבע ערכת הנושא נכשל. מצב ערכת הנושא נשמר."
+    },
+    "language": "Language/שפה",
+    "reorder": {
+      "instructions": "בחר פריט להעביר, ואז בחר במיקום היעד",
+      "saved": "הסידור נשמר"
+    },
+    "service": "שירות מוזיקה",
+    "status": {
+      "saved": "ההגדרות נשמרו בהצלחה"
+    },
+    "visibility": {
+      "instructions": "בחר פריט להציג או להסתיר. [x] = מוצג, [] = מוסתר",
+      "saved": "הגדרות הנראות נשמרו"
+    }
+  },
+  "status": {
+    "error": "התרחשה שגיאה",
+    "loading": "טוען...",
+    "load_more": "טען עוד...",
+    "no_data": "אין מידע זמין!",
+    "no_updates": "אין עדכונים זמינים. ברשותך הגרסה העדכנית",
+    "update_available": "גרסה חדשה זמינה. לעדכן עכשיו?"
+  },
+  "time": {
+    "error": {
+      "invalid_duration": "משך זמן חייב להיות בין 1 ל- 999",
+      "invalid_format": "פורמט זמן שגוי"
+    },
+    "minutes": "דקות"
+  },
+  "timer": {
+    "action": "פעולת קוצב זמן",
+    "actions": {
+      "exit_app": "סגור אפליקציה",
+      "stop_playback": "עצור השמעה"
+    },
+    "cancel": "בטל קוצב זמן",
+    "confirm": {
+      "exit": "האפליקציה תסגר כאשר קוצב הזמן ייגמר. להמשיך?"
+    },
+    "set": "קבע קוצב זמן",
+    "sleep_timer": "קוצב זמן לשינה",
+    "status": {
+      "cancelled": "קוצב זמן לשינה בוטל",
+      "expired": "קוצב זמן לשינה סיים",
+      "set": "קוצב זמן לשינה הופעל"
+    }
+  }
+}

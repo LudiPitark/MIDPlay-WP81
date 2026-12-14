@@ -1,0 +1,216 @@
+{
+  "action": {
+    "back": "Wróć",
+    "cancel": "Anuluj",
+    "exit": "Wyjdź",
+    "ok": "OK",
+    "save": "Zapisz"
+  },
+  "app": {
+    "name": "MIDPlay"
+  },
+  "confirm": {
+    "exit": "Na pewno chcesz wyjść?",
+    "discard_changes": "Odrzucić niezapisane zmiany?"
+  },
+  "favorites": {
+    "add": "Dodaj do ulubionych",
+    "error": {
+      "remove_failed": "Nie udało się usunąć z ulubionych",
+      "save_failed": "Nie udało się dodać do ulubionych"
+    },
+    "remove": "Usuń z ulubionych",
+    "status": {
+      "added": "Dodano do ulubionych",
+      "already_exists": "Utwór już w ulubionych",
+      "removed": "Usunięto z ulubionych"
+    }
+  },
+  "language": {
+    "en": "English",
+    "tr": "Türkçe",
+    "vi": "Tiếng Việt",
+    "he": "עברית",
+    "pl": "Polski"
+  },
+  "media": {
+    "album": "Album",
+    "playlist": "Playlista",
+    "track": "Utwór"
+  },
+  "menu": {
+    "discover_playlists": "Odkrywaj playlisty",
+    "favorites": "Ulubione",
+    "now_playing": "Teraz odtwarzane",
+    "recent": "Ostatnie",
+    "reorder": "Przestaw menu",
+    "search": "Wyszukaj",
+    "settings": "Ustawienia",
+    "about": "Więcej informacji",
+    "visibility": "Widoczność menu",
+    "equalizer": "Korektor"
+  },
+  "player": {
+    "next": "Następny",
+    "play": "Odtwórz",
+    "previous": "Poprzedni",
+    "repeat": "Powtórz",
+    "show_playlist": "Pokaż playlisty",
+    "shuffle": "Odtwarzanie losowe",
+    "status": {
+      "loading": "Ładowanie...",
+      "paused": "Zatrzymano",
+      "playing": "Odtwarzanie...",
+      "starting": "Uruchamiam...",
+      "stopped": "Zatrzymano",
+      "stopping": "Zatrzymuję...",
+      "finished": "Zakończono",
+      "ready": "Gotowy"
+    },
+    "stop": "Zatrzymaj",
+    "volume": "Głośność"
+  },
+  "details": {
+    "title": "Szczegóły",
+    "name": "Nazwa",
+    "type": "Typ",
+    "custom": "Własne",
+    "system": "System",
+    "track_count": "Ilość utworów",
+    "artist": "Wykonawca",
+    "duration": "Czas trwania",
+    "url": "URL",
+    "unknown_artist": "Nieznany wykonawca",
+    "unknown_duration": "Nieznany czas",
+    "no_url": "Brak URL"
+  },
+  "playlist": {
+    "add_track": "Dodaj do playlisty",
+    "create": "Utwórz playlistę",
+    "confirm": {
+      "delete_with_tracks": "Playlista nie jest pusta. Na pewno usunąć?"
+    },
+    "view_tracks": "Wyświetl listę utworów",
+    "error": {
+      "add_track_failed": "Nie udało się dodać utworu do playlisty",
+      "track_already_exists": "Utwór już jest w playliście",
+      "cannot_rename_system": "Nie można zmienić nazwy playlisty systemowej",
+      "create_failed": "Nie udało się stworzyć playlisty",
+      "empty_name": "Nazwa playlisty nie może być pusta",
+      "remove_track_failed": "Nie udało się usunąć utworu z playlisty",
+      "rename_failed": "Nie udało się zmienić nazwy"
+    },
+    "name": "Nazwa playlisty",
+    "rename": "Zmień nazwę playlisty",
+    "select": "Wybierz playlistę",
+    "status": {
+      "created": "Stworzono playlistę",
+      "no_custom": "Brak własnych playlist",
+      "renamed": "Zmieniono nazwę",
+      "track_added": "Dodano utwór",
+      "track_removed": "Usunięto utwór"
+    }
+  },
+  "queue": {
+    "add_to_queue": "Dodaj do kolejki",
+    "add_all_to_queue": "Dodaj wszystko do kolejki",
+    "added": "Dodano do kolejkę",
+    "sort": "Sortuj kolejkę",
+    "save_as_playlist": "Zapisz jako playlistę"
+  },
+  "recent": {
+    "clear": "Wyczyść historię",
+    "confirm": {
+      "clear": "Wyczyścić całą historię?"
+    },
+    "status": {
+      "cleared": "Historia wyczyszczona"
+    }
+  },
+  "search": {
+    "error": {
+      "empty_keyword": "Napisz co chcesz wyszukać"
+    },
+    "placeholder": "Wyszukaj...",
+    "results": "Wyniki wyszukiwania",
+    "status": {
+      "no_results": "Nic nie znaleziono",
+      "searching": "Szukanie: {0}"
+    },
+    "type": "Typ wyszukiwania"
+  },
+  "session": {
+    "resume_prompt": "Wznowić ostatnią sesję?"
+  },
+  "settings": {
+    "audio_quality": "Jakość dźwięku",
+    "auto_update": "Automatyczne aktualizacje",
+    "check_update": "Sprawdź aktualizacje",
+    "save_last_session": "Zapisz ostatnią sesję",
+    "options": "Opcje",
+    "theme_mode": "Wygląd",
+    "theme_color": "Motyw",
+    "load_thumbnails": "Ładuj miniatury",
+    "theme_mode_options": {
+      "dark": "Ciemny",
+      "light": "Jasny"
+    },
+    "player_method": "Sposób odtwarzania",
+    "player_method_options": {
+      "pass_inputstream": "Przekaż strumień wejściowy",
+      "pass_url": "Przekaż URL"
+    },
+    "error": {
+      "save_failed": "Nie udało się załadować ustawień",
+      "save_theme": "Błąd zapisywania motywu: {0}",
+      "load_theme": "Błąd ładowania motywu: {0}",
+      "color_update_failed": "Aktualizacja koloru motywu nie powiodła się. Zapisano tryb wyglądu."
+    },
+    "language": "Język",
+    "reorder": {
+      "instructions": "Najpierw wybierz ustawienie do przemieszczenia, następnie wybierz pozycję docelową",
+      "saved": "Kolejność zapisana"
+    },
+    "service": "Usługa",
+    "status": {
+      "saved": "Zapisano"
+    },
+    "visibility": {
+      "instructions": "Wybierz elementy do ukrycia/pokazania. [x] = pokaż, [] = ukryj",
+      "saved": "Zapisano"
+    }
+  },
+  "status": {
+    "error": "Wystąpił błąd",
+    "loading": "Ładowanie...",
+    "load_more": "Załaduj więcej...",
+    "no_data": "Brak danych!",
+    "no_updates": "Brak nowych aktualizacji. Masz najnowszą wersję",
+    "update_available": "Dostępna jest nowa wersja. Zaktualizować?"
+  },
+  "time": {
+    "error": {
+      "invalid_duration": "Czas musi być w zakresie 1-999 minut",
+      "invalid_format": "Zły format czasu"
+    },
+    "minutes": "Minuty"
+  },
+  "timer": {
+    "action": "Funkcje minutnika",
+    "actions": {
+      "exit_app": "Opuść aplikację",
+      "stop_playback": "Zatrzymaj odtwarzanie"
+    },
+    "cancel": "Zatrzymaj minutnik",
+    "confirm": {
+      "exit": "Minutnik zamknie aplikacje po określonym czasie, kontynuować?"
+    },
+    "set": "Ustaw minutnik",
+    "sleep_timer": "Minutnik",
+    "status": {
+      "cancelled": "Odliczanie zatrzymane",
+      "expired": "Koniec odliczania",
+      "set": "Aktywowano odliczanie"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+<Page
+    x:Class="MIDPlay.Pages.HubPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Page.BottomAppBar>
+        <CommandBar ClosedDisplayMode="Minimal">
+            <AppBarButton x:Name="SearchButton" Icon="Find" Click="OnSearch" />
+            <AppBarButton x:Name="PlayButton" Icon="Play" Click="OnPlayPause" />
+            <AppBarButton x:Name="NowButton" Icon="Audio" Click="OnNowPlaying" />
+            <CommandBar.SecondaryCommands>
+                <AppBarButton x:Name="SettingsButton" Click="OnSettings" />
+                <AppBarButton x:Name="AboutButton" Click="OnAbout" />
+            </CommandBar.SecondaryCommands>
+        </CommandBar>
+    </Page.BottomAppBar>
+
+    <Hub x:Name="TheHub" Header="midplay" SectionHeaderClick="OnSectionHeaderClick">
+
+        <!-- the main menu, as big lower-case links -->
+        <HubSection x:Name="MenuSection" Width="360">
+            <DataTemplate>
+                <ListView ItemsSource="{Binding Menu}" ItemTemplate="{StaticResource MenuTemplate}"
+                          IsItemClickEnabled="True" ItemClick="OnMenuClick" SelectionMode="None" />
+            </DataTemplate>
+        </HubSection>
+
+        <HubSection x:Name="NowSection" Width="360" IsHeaderInteractive="True">
+            <DataTemplate>
+                <Grid Tapped="OnNowTapped" Background="Transparent">
+                    <StackPanel Visibility="{Binding HasNow, Converter={StaticResource VisibleIf}}">
+                        <Grid Width="300" Height="300" HorizontalAlignment="Left" Background="{ThemeResource PhoneAccentBrush}">
+                            <TextBlock Text="&#x266B;" FontFamily="Segoe UI Symbol" FontSize="120" Foreground="White"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            <Image Source="{Binding NowThumb, Converter={StaticResource Img}, ConverterParameter=300}" Stretch="UniformToFill" />
+                        </Grid>
+                        <TextBlock Text="{Binding NowTitle}" Style="{ThemeResource ListViewItemTextBlockStyle}"
+                                   Margin="0,12,0,0" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+                        <TextBlock Text="{Binding NowArtist}" Style="{ThemeResource ListViewItemSubheaderTextBlockStyle}"
+                                   TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+                    </StackPanel>
+                    <TextBlock Text="{Binding NothingText}" Style="{StaticResource EmptyTextStyle}"
+                               Visibility="{Binding HasNow, Converter={StaticResource VisibleIf}, ConverterParameter=not}" />
+                </Grid>
+            </DataTemplate>
+        </HubSection>
+
+        <HubSection x:Name="DiscoverSection" Width="360" IsHeaderInteractive="True">
+            <DataTemplate>
+                <Grid>
+                    <ListView ItemsSource="{Binding Discover}" ItemTemplate="{StaticResource PlaylistTemplate}"
+                              IsItemClickEnabled="True" ItemClick="OnPlaylistClick" SelectionMode="None" />
+                    <TextBlock Text="{Binding DiscoverStatus}" Style="{StaticResource EmptyTextStyle}"
+                               Visibility="{Binding DiscoverStatus, Converter={StaticResource VisibleIf}}" />
+                </Grid>
+            </DataTemplate>
+        </HubSection>
+
+        <HubSection x:Name="RecentSection" Width="360" IsHeaderInteractive="True">
+            <DataTemplate>
+                <Grid>
+                    <ListView ItemsSource="{Binding Recent}" ItemTemplate="{StaticResource RecentTemplate}"
+                              IsItemClickEnabled="True" ItemClick="OnRecentClick" SelectionMode="None" />
+                    <TextBlock Text="{Binding RecentStatus}" Style="{StaticResource EmptyTextStyle}"
+                               Visibility="{Binding RecentStatus, Converter={StaticResource VisibleIf}}" />
+                </Grid>
+            </DataTemplate>
+        </HubSection>
+    </Hub>
+</Page>

@@ -1,0 +1,40 @@
+<Page
+    x:Class="MIDPlay.Pages.SearchPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <TextBox x:Name="Query" Grid.Row="0" Margin="19,24,19,0" InputScope="Search" KeyDown="OnQueryKeyDown" />
+
+        <!-- one search box, results split by type: the Metro pivot pattern -->
+        <Pivot x:Name="Results" Grid.Row="1" SelectionChanged="OnPivotChanged">
+            <PivotItem x:Name="PlaylistsItem" Margin="19,14,19,0">
+                <Grid>
+                    <ListView x:Name="PlaylistsList" ItemTemplate="{StaticResource PlaylistTemplate}"
+                              IsItemClickEnabled="True" ItemClick="OnPlaylistClick" SelectionMode="None" Holding="OnPlaylistHolding" />
+                    <TextBlock x:Name="PlaylistsStatus" Style="{StaticResource EmptyTextStyle}" />
+                </Grid>
+            </PivotItem>
+            <PivotItem x:Name="AlbumsItem" Margin="19,14,19,0">
+                <Grid>
+                    <ListView x:Name="AlbumsList" ItemTemplate="{StaticResource PlaylistTemplate}"
+                              IsItemClickEnabled="True" ItemClick="OnPlaylistClick" SelectionMode="None" Holding="OnPlaylistHolding" />
+                    <TextBlock x:Name="AlbumsStatus" Style="{StaticResource EmptyTextStyle}" />
+                </Grid>
+            </PivotItem>
+            <PivotItem x:Name="SongsItem" Margin="19,14,19,0">
+                <Grid>
+                    <ListView x:Name="SongsList" ItemTemplate="{StaticResource TrackTemplate}"
+                              IsItemClickEnabled="True" ItemClick="OnSongClick" SelectionMode="None" Holding="OnSongHolding" />
+                    <TextBlock x:Name="SongsStatus" Style="{StaticResource EmptyTextStyle}" />
+                </Grid>
+            </PivotItem>
+        </Pivot>
+    </Grid>
+</Page>

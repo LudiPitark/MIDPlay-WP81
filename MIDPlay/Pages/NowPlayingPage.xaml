@@ -1,0 +1,58 @@
+<Page
+    x:Class="MIDPlay.Pages.NowPlayingPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Page.BottomAppBar>
+        <CommandBar>
+            <AppBarButton x:Name="PrevButton" Icon="Previous" Click="OnPrevious" />
+            <AppBarButton x:Name="PlayButton" Icon="Play" Click="OnPlayPause" />
+            <AppBarButton x:Name="NextButton" Icon="Next" Click="OnNext" />
+            <AppBarButton x:Name="QueueButton" Icon="List" Click="OnQueue" />
+            <CommandBar.SecondaryCommands>
+                <AppBarButton x:Name="ShuffleButton" Click="OnShuffle" />
+                <AppBarButton x:Name="RepeatButton" Click="OnRepeat" />
+                <AppBarButton x:Name="SleepButton" Click="OnSleep" />
+                <AppBarButton x:Name="AddButton" Click="OnAddToPlaylist" />
+                <AppBarButton x:Name="DetailsButton" Click="OnDetails" />
+                <AppBarButton x:Name="StopButton" Click="OnStop" />
+            </CommandBar.SecondaryCommands>
+        </CommandBar>
+    </Page.BottomAppBar>
+
+    <Grid Margin="19,0,19,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="AppTitle" Style="{ThemeResource TitleTextBlockStyle}" Margin="0,12,0,12" />
+
+        <!-- cover: an accent square with a note until (or unless) the image loads -->
+        <Viewbox Grid.Row="1" Stretch="Uniform" HorizontalAlignment="Left" VerticalAlignment="Top">
+            <Grid Width="360" Height="360" Background="{ThemeResource PhoneAccentBrush}">
+                <TextBlock Text="&#x266B;" FontFamily="Segoe UI Symbol" FontSize="150" Foreground="White"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                <Image x:Name="Cover" Stretch="UniformToFill" />
+            </Grid>
+        </Viewbox>
+
+        <StackPanel Grid.Row="2" Margin="0,12,0,6">
+            <TextBlock x:Name="Artist" Style="{ThemeResource ListViewItemSubheaderTextBlockStyle}"
+                       Foreground="{ThemeResource PhoneAccentBrush}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+            <TextBlock x:Name="TitleText" FontFamily="Segoe WP Light" FontSize="34" Margin="0,-4,0,0"
+                       TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+            <TextBlock x:Name="StateText" Style="{ThemeResource BodyTextBlockStyle}" Foreground="{ThemeResource PhoneMidBrush}" />
+            <Slider x:Name="Seek" Minimum="0" Maximum="1" StepFrequency="1" IsThumbToolTipEnabled="False"
+                    Margin="0,6,0,-24" ValueChanged="OnSeekChanged" />
+            <Grid>
+                <TextBlock x:Name="Elapsed" Style="{ThemeResource BodyTextBlockStyle}" Foreground="{ThemeResource PhoneMidBrush}" />
+                <TextBlock x:Name="Total" Style="{ThemeResource BodyTextBlockStyle}" Foreground="{ThemeResource PhoneMidBrush}"
+                           HorizontalAlignment="Right" />
+            </Grid>
+            <TextBlock x:Name="SleepText" Style="{ThemeResource BodyTextBlockStyle}" Foreground="{ThemeResource PhoneAccentBrush}" />
+        </StackPanel>
+    </Grid>
+</Page>

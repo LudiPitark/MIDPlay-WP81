@@ -1,0 +1,232 @@
+{
+  "action": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "exit": "Exit",
+    "ok": "OK",
+    "save": "Save"
+  },
+  "app": {
+    "name": "MIDPlay"
+  },
+  "confirm": {
+    "exit": "Are you sure you want to exit?",
+    "discard_changes": "Discard unsaved changes?"
+  },
+  "favorites": {
+    "add": "Add to Favorites",
+    "error": {
+      "remove_failed": "Failed to remove favorite",
+      "save_failed": "Failed to save favorite"
+    },
+    "remove": "Remove from Favorites",
+    "status": {
+      "added": "Added to favorites",
+      "already_exists": "Already in favorites",
+      "removed": "Removed from favorites"
+    }
+  },
+  "language": {
+    "en": "English",
+    "tr": "Türkçe",
+    "vi": "Tiếng Việt",
+    "he": "עברית",
+    "pl": "Polski"
+  },
+  "media": {
+    "album": "Album",
+    "playlist": "Playlist",
+    "track": "Track"
+  },
+  "menu": {
+    "discover_playlists": "Discover Playlists",
+    "favorites": "Favorites",
+    "now_playing": "Now Playing",
+    "recent": "Recent",
+    "reorder": "Reorder Menu",
+    "search": "Search",
+    "settings": "Settings",
+    "about": "About",
+    "visibility": "Menu Visibility",
+    "equalizer": "Equalizer"
+  },
+  "player": {
+    "next": "Next",
+    "play": "Play",
+    "previous": "Previous",
+    "repeat": "Repeat",
+    "show_playlist": "Show Playlist",
+    "shuffle": "Shuffle",
+    "status": {
+      "loading": "Loading...",
+      "paused": "Paused",
+      "playing": "Playing...",
+      "starting": "Starting...",
+      "stopped": "Stopped",
+      "stopping": "Stopping...",
+      "finished": "Finished",
+      "ready": "Ready"
+    },
+    "stop": "Stop",
+    "volume": "Volume"
+  },
+  "details": {
+    "title": "Details",
+    "name": "Name",
+    "type": "Type",
+    "custom": "Custom",
+    "system": "System",
+    "track_count": "Track Count",
+    "artist": "Artist",
+    "duration": "Duration",
+    "url": "URL",
+    "unknown_artist": "Unknown Artist",
+    "unknown_duration": "Unknown Duration",
+    "no_url": "No URL"
+  },
+  "playlist": {
+    "add_track": "Add to Playlist",
+    "create": "Create Playlist",
+    "confirm": {
+      "delete_with_tracks": "This playlist is not empty. Delete all?"
+    },
+    "view_tracks": "View Track List",
+    "error": {
+      "add_track_failed": "Failed to add track to playlist",
+      "track_already_exists": "Track already exists in playlist",
+      "cannot_rename_system": "Cannot rename system playlists",
+      "create_failed": "Failed to create playlist",
+      "empty_name": "Playlist name cannot be empty",
+      "remove_track_failed": "Failed to remove track from playlist",
+      "rename_failed": "Failed to rename playlist"
+    },
+    "name": "Playlist Name",
+    "rename": "Rename Playlist",
+    "select": "Select Playlist",
+    "status": {
+      "created": "Playlist created successfully",
+      "no_custom": "No custom playlists available",
+      "renamed": "Playlist renamed successfully",
+      "track_added": "Track added to playlist successfully",
+      "track_removed": "Track removed from playlist successfully"
+    },
+    "pin": "Pin to Start"
+  },
+  "queue": {
+    "add_to_queue": "Add to Queue",
+    "add_all_to_queue": "Add All to Queue",
+    "added": "Added to queue",
+    "sort": "Sort Queue",
+    "save_as_playlist": "Save as Playlist"
+  },
+  "recent": {
+    "clear": "Clear History",
+    "confirm": {
+      "clear": "Clear all recent items?"
+    },
+    "status": {
+      "cleared": "History cleared"
+    }
+  },
+  "search": {
+    "error": {
+      "empty_keyword": "Please enter a keyword to search"
+    },
+    "placeholder": "Enter keywords to search...",
+    "results": "Search Results",
+    "status": {
+      "no_results": "No results found",
+      "searching": "Searching for: {0}"
+    },
+    "type": "Search Type"
+  },
+  "session": {
+    "resume_prompt": "Resume your last session?"
+  },
+  "settings": {
+    "audio_quality": "Audio Quality",
+    "auto_update": "Automatic Updates",
+    "check_update": "Check for Updates",
+    "save_last_session": "Save Last Session",
+    "options": "Options",
+    "theme_mode": "Appearance",
+    "theme_color": "Theme Color",
+    "use_wifi": "Use Wi-Fi (Blackberry)",
+    "load_thumbnails": "Load Thumbnails",
+    "theme_mode_options": {
+      "dark": "Dark",
+      "light": "Light"
+    },
+    "player_method": "Player Method",
+    "player_method_options": {
+      "pass_inputstream": "Pass InputStream",
+      "pass_url": "Pass URL"
+    },
+    "error": {
+      "save_failed": "Failed to save settings",
+      "save_theme": "Error saving theme: {0}",
+      "load_theme": "Error loading theme: {0}",
+      "color_update_failed": "Theme color update failed. Theme mode was saved."
+    },
+    "language": "Language",
+    "reorder": {
+      "instructions": "Select an item to move, then select the destination position",
+      "saved": "Order saved"
+    },
+    "service": "Service",
+    "status": {
+      "saved": "Settings saved successfully"
+    },
+    "visibility": {
+      "instructions": "Select items to hide/show. [x] = show, [] = hide",
+      "saved": "Visibility settings saved"
+    },
+    "server": "Server address",
+    "service_demo": "Demo (offline sample data)",
+    "theme_note": "Light/dark theme and accent colour follow your phone (Settings > start+theme)."
+  },
+  "status": {
+    "error": "An error occurred",
+    "loading": "Loading...",
+    "load_more": "Load more...",
+    "no_data": "No data available!",
+    "no_updates": "No updates available. You have the latest version",
+    "update_available": "New version available. Update now?",
+    "refresh": "Refresh"
+  },
+  "time": {
+    "error": {
+      "invalid_duration": "Duration must be 1-999 minutes",
+      "invalid_format": "Invalid time format"
+    },
+    "minutes": "Minutes"
+  },
+  "timer": {
+    "action": "Timer Action",
+    "actions": {
+      "exit_app": "Exit Application",
+      "stop_playback": "Stop Playback"
+    },
+    "cancel": "Cancel Timer",
+    "confirm": {
+      "exit": "Timer will exit the application when expired. Continue?"
+    },
+    "set": "Set Timer",
+    "sleep_timer": "Sleep Timer",
+    "status": {
+      "cancelled": "Sleep timer cancelled",
+      "expired": "Sleep timer expired",
+      "set": "Sleep timer activated"
+    }
+  },
+  "eq": {
+    "enable": "Enable",
+    "presets": "Presets",
+    "manual": "Manual",
+    "band": "Band",
+    "not_supported": "Equalizer is not supported on this device"
+  },
+  "about": {
+    "text": "Windows Phone 8.1 port of the MIDPlay J2ME music player."
+  }
+}
