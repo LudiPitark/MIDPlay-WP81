@@ -4,6 +4,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 VisualStudioVersion = 14.0.25420.1
 MinimumVisualStudioVersion = 12.0.21005.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MIDPlay", "MIDPlay\MIDPlay.csproj", "{B0334F94-2861-4A87-BFDD-E76A13822EBB}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D8A9479B-C28B-4D54-A520-A728E4C3E5A0} = {D8A9479B-C28B-4D54-A520-A728E4C3E5A0}
+	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MIDPlay.BackgroundAudio", "MIDPlay.BackgroundAudio\MIDPlay.BackgroundAudio.csproj", "{D8A9479B-C28B-4D54-A520-A728E4C3E5A0}"
 EndProject
