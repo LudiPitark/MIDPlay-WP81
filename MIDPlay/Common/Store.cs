@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Threading;
 using System.Threading.Tasks;
 using MIDPlay.Shared;
@@ -199,7 +200,7 @@ namespace MIDPlay.Common
         // ------------------------------------------------------------------ favorites
         public static IList<Playlist> Favorites
         {
-            get { return favorites.AsReadOnly(); }
+            get { return new ReadOnlyCollection<Playlist>(favorites); }
         }
 
         public static IList<Playlist> CustomPlaylists
@@ -280,7 +281,7 @@ namespace MIDPlay.Common
         // ------------------------------------------------------------------ recent
         public static IList<RecentItem> Recent
         {
-            get { return recent.AsReadOnly(); }
+            get { return new ReadOnlyCollection<RecentItem>(recent); }
         }
 
         internal static void RecordRecent(RecentItem item)

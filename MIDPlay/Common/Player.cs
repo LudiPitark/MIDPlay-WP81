@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.IO;
 using System.Threading.Tasks;
 using MIDPlay.Shared;
@@ -153,7 +154,7 @@ namespace MIDPlay.Common
         // ------------------------------------------------------------------ state
         internal static IList<Track> Queue
         {
-            get { return queue.AsReadOnly(); }
+            get { return new ReadOnlyCollection<Track>(queue); }
         }
 
         public static int Index
