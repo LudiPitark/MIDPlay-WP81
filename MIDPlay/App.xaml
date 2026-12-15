@@ -80,6 +80,9 @@
             <Setter Property="Foreground" Value="{ThemeResource PhoneMidBrush}" />
             <Setter Property="Margin" Value="0,12,0,0" />
             <Setter Property="TextWrapping" Value="Wrap" />
+            <!-- drawn over the list it describes: must not take touches away from it -->
+            <Setter Property="IsHitTestVisible" Value="False" />
+            <Setter Property="VerticalAlignment" Value="Top" />
         </Style>
     </Application.Resources>
 </Application>
